@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Django Sorcerer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/theme/dracula.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-hat-wizard"></i> Django Sorcerer</h1>
+            <div class="game-stats">
+                <div id="level-display" class="stat-item">
+                    <i class="fas fa-dungeon"></i> Level: <span id="current-level">1</span> / <span id="total-levels">3</span>
+                </div>
+                <div id="score-display" class="stat-item">
+                    <i class="fas fa-star"></i> Score: <span id="score">0</span>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div class="game-area">
+                <div class="instructions panel">
+                    <h2 id="level-title"></h2>
+                    <p id="level-description"></p>
+                    <div class="models-display">
+                        <h3><i class="fas fa-database"></i> Models</h3>
+                        <pre id="models-code"></pre>
+                    </div>
+                </div>
+                <div class="editor-area panel">
+                    <h3><i class="fas fa-keyboard"></i> Your Spell (Query)</h3>
+                    <textarea id="code-editor"></textarea>
+                    <div class="button-group">
+                        <button id="run-button"><i class="fas fa-bolt"></i> Cast Spell</button>
+                        <button id="hint-button"><i class="fas fa-question-circle"></i> Seek Wisdom</button>
+                    </div>
+                    <div id="hint-text" class="hidden"></div>
+                </div>
+            </div>
+            <div class="output-area panel">
+                <h3><i class="fas fa-terminal"></i> Result</h3>
+                <pre id="output"></pre>
+            </div>
+        </main>
+        <footer>
+            <p>A Gamified Django Learning Adventure</p>
+        </footer>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/mode/python/python.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
